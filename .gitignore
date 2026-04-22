@@ -1,0 +1,64 @@
+# --- Secrets & Credentials (NEVER commit) ---
+.env
+.env.*
+!.env.example
+credentials.json
+credentials.*.json
+token.json
+token.*.json
+*.pem
+*.key
+
+# --- Persistent browser sessions ---
+.whatsapp_session/
+.linkedin_session/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- PM2 / Runtime logs ---
+pm2-logs/
+*.log
+
+# --- Runtime state / dedup / rate limits (personal data) ---
+Logs/
+AI_Employee_Vault/Logs/
+
+# --- Vault runtime folders (contain personal mail/LinkedIn/WhatsApp data) ---
+AI_Employee_Vault/Inbox/
+AI_Employee_Vault/Needs_Action/
+AI_Employee_Vault/In_Progress/
+AI_Employee_Vault/Plans/
+AI_Employee_Vault/Pending_Approval/
+AI_Employee_Vault/Approved/
+AI_Employee_Vault/Rejected/
+AI_Employee_Vault/Needs_Manual/
+AI_Employee_Vault/Done/
+AI_Employee_Vault/Reports/
+
+# --- Obsidian workspace-specific ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+AI_Employee_Vault/.obsidian/workspace.json
+AI_Employee_Vault/.obsidian/workspace-mobile.json
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Claude local settings ---
+.claude/settings.local.json

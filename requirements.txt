@@ -1,0 +1,24 @@
+# Digital FTE Silver Tier — Python Dependencies
+# Install with: pip install -r requirements.txt
+# After install run: playwright install chromium
+
+# --- Google / Gmail API ---
+google-auth>=2.28.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+
+# --- Browser automation (WhatsApp Web + LinkedIn) ---
+playwright>=1.43.0
+
+# --- File system watching (approval_handler.py) ---
+watchdog>=4.0.0
+
+# --- Environment variable loading ---
+python-dotenv>=1.0.1
+
+# --- Desktop notifications (approval_handler.py) ---
+plyer>=2.1.0
+
+# --- HTTP requests (optional utilities) ---
+requests>=2.31.0
